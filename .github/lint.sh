@@ -12,7 +12,10 @@ python -m pip install --quiet --disable-pip-version-check \
   yamllint==1.38.0 actionlint-py==1.7.12.25 shellcheck-py==0.12.0.1
 
 # Files that a tool generates or another project owns.
-others=(':(exclude)_bmad' ':(exclude).agents' ':(exclude).claude/skills')
+others=(
+  ':(exclude)_bmad' ':(exclude)_bmad-output'
+  ':(exclude).agent' ':(exclude).agents' ':(exclude).gemini' ':(exclude).shared' ':(exclude).claude/skills'
+)
 
 # Helm templates only become YAML once Helm has filled them in.
 git ls-files -z '*.yml' '*.yaml' "${others[@]}" ':(exclude)*/templates/*' | xargs -0 -r yamllint --strict
