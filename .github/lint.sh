@@ -14,6 +14,7 @@ python -m pip install --quiet --disable-pip-version-check \
 # Files that a tool generates or another project owns.
 others=(':(exclude)_bmad' ':(exclude).agents' ':(exclude).claude/skills')
 
-git ls-files -z '*.yml' '*.yaml' "${others[@]}" | xargs -0 -r yamllint --strict
+# Helm templates only become YAML once Helm has filled them in.
+git ls-files -z '*.yml' '*.yaml' "${others[@]}" ':(exclude)*/templates/*' | xargs -0 -r yamllint --strict
 git ls-files -z '*.sh' "${others[@]}" | xargs -0 -r shellcheck
 if [[ -d .github/workflows ]]; then actionlint; fi
