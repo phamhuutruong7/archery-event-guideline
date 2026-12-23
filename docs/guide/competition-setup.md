@@ -4,9 +4,10 @@ After successfully creating an event and registering athletes, the next step is 
 
 ## 1. Understanding Competitions
 
-Navigate to the **Competitions** tab within your Event Dashboard. Here you will see a list of all active competitions for your event. 
+Navigate to the **Competitions** tab within your Event Dashboard. Here you will see a list of all active competitions for your event.
 
 Selecting a specific competition will take you to the **Competition Dashboard**, where you manage the two main phases of an archery tournament:
+
 1. **Qualification Round**
 2. **Elimination Round**
 
@@ -21,9 +22,9 @@ Before scoring can begin, the host must assign athletes to specific targets on t
 1. Navigate to the **Schedule** or **Setup** section of your Competition.
 2. Select **Qualification Setup**.
 3. You will see a list of all registered athletes for this category.
-4. **Assign Targets:** Enter the Target ID (e.g., "1A", "2B") for each athlete. 
-   - *Tip: The application helps you organize athletes by ensuring no two athletes are assigned the exact same target position simultaneously.*
-5. **Save Assignments:** Once all athletes are assigned, click save. 
+4. **Assign Targets:** Enter the Target ID (e.g., "1A", "2B") for each athlete.
+   - _Tip: The application helps you organize athletes by ensuring no two athletes are assigned the exact same target position simultaneously._
+5. **Save Assignments:** Once all athletes are assigned, click save.
 
 This assignment dictates which digital scoresheet the athlete or their assigned referee will have access to during the round.
 
@@ -40,6 +41,7 @@ Once the Qualification round is complete and all scores are finalized, the syste
 5. **Review Matches:** You can review the generated matchups before officially starting the Elimination round.
 
 ### Managing Byes
+
 If the number of athletes is not a perfect power of two (e.g., 16, 32, 64), the system will automatically assign **Byes** to the top-seeded athletes, allowing them to advance automatically to the next round.
 
-👉 *Next Step:* [Learn about the Scoring Workflow](./scoring-workflow.md)
+👉 _Next Step:_ [Learn about the Scoring Workflow](./scoring-workflow.md)

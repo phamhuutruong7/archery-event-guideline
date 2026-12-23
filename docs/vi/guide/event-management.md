@@ -22,20 +22,27 @@ Sau khi được tạo, bạn sẽ được chuyển hướng đến **Bảng đ
 Bảng điều khiển của Ban Tổ chức (`EventDetailView`) là phòng điều khiển trung tâm của bạn để quản lý vòng đời sự kiện. Nó cung cấp một số tab để quản lý các khía cạnh khác nhau của sự kiện của bạn:
 
 ### Tổng quan
+
 Tab này hiển thị thông tin tổng quan về sự kiện, bao gồm trạng thái, ngày tháng và tổng số người tham gia.
 
 ### Vận động viên
+
 Trước khi cuộc thi có thể bắt đầu, các vận động viên phải được đăng ký vào sự kiện.
+
 - Sử dụng chức năng **Đăng ký Vận động viên** để thêm người tham gia.
 - Bạn có thể xem danh sách tất cả các vận động viên đã đăng ký, đội của họ và các hạng mục tương ứng của họ (ví dụ: Cung 1 dây Nam, Cung trợ lực Nữ).
 
 ### Trọng tài
+
 Trọng tài chịu trách nhiệm xác minh điểm số trong suốt sự kiện.
+
 - Chỉ định người dùng có vai trò trọng tài cho sự kiện của bạn.
 - Chỉ các trọng tài đã đăng ký mới có quyền truy cập vào bảng điểm trong quá trình thi đấu.
 
 ### Cài đặt của Ban Tổ chức
+
 Tab này cung cấp các quyền kiểm soát quản trị:
+
 - **Chỉnh sửa Chi tiết:** Sửa đổi tên sự kiện, ngày tháng hoặc địa điểm.
 - **Tạo Cuộc thi:** Dựa trên các vận động viên đã đăng ký, hệ thống có thể tự động phân nhóm họ vào các hạng mục thi đấu hợp lệ.
 
@@ -43,4 +50,4 @@ Tab này cung cấp các quyền kiểm soát quản trị:
 
 Khi tất cả các vận động viên và trọng tài của bạn đã được đăng ký và chi tiết sự kiện của bạn đã được hoàn thiện, bạn đã sẵn sàng chuyển sang giai đoạn **Thiết lập Thi đấu**. Điều này bao gồm việc lên lịch các vòng Phân hạng và tạo sơ đồ đấu Loại.
 
-👉 *Bước tiếp theo:* [Tìm hiểu cách thiết lập các cuộc thi của bạn](./competition-setup.md)
+👉 _Bước tiếp theo:_ [Tìm hiểu cách thiết lập các cuộc thi của bạn](./competition-setup.md)

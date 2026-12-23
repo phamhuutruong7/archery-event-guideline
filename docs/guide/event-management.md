@@ -22,20 +22,27 @@ Once created, you will be redirected to the **Event Dashboard**, also known as t
 The Host Panel (`EventDetailView`) is your central control room for managing the event lifecycle. It provides several tabs to manage different aspects of your event:
 
 ### Overview
+
 This tab displays high-level information about the event, including its status, dates, and total number of participants.
 
 ### Athletes
+
 Before a competition can begin, athletes must be registered to the event.
+
 - Use the **Register Athlete** action to add participants.
 - You can view the list of all registered athletes, their associated teams, and their respective categories (e.g., Recurve Men, Compound Women).
 
 ### Referees
+
 Referees are responsible for verifying scores during the event.
+
 - Assign users with the referee role to your event.
 - Only registered referees will have access to the scoring sheets during the competition.
 
 ### Host Settings
+
 This tab provides administrative controls:
+
 - **Edit Details:** Modify the event name, dates, or location.
 - **Generate Competitions:** Based on the registered athletes, the system can automatically group them into valid competition categories.
 
@@ -43,4 +50,4 @@ This tab provides administrative controls:
 
 Once all your athletes and referees are registered, and your event details are finalized, you are ready to transition to the **Competition Setup** phase. This involves scheduling the Qualification rounds and generating Elimination brackets.
 
-👉 *Next Step:* [Learn how to set up your competitions](./competition-setup.md)
+👉 _Next Step:_ [Learn how to set up your competitions](./competition-setup.md)

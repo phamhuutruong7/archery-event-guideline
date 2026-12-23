@@ -7,6 +7,7 @@ Sau khi tạo thành công một sự kiện và đăng ký vận động viên,
 Điều hướng đến tab **Cuộc thi** trong Bảng điều khiển Sự kiện của bạn. Tại đây bạn sẽ thấy danh sách tất cả các cuộc thi đang hoạt động cho sự kiện của mình.
 
 Việc chọn một cuộc thi cụ thể sẽ đưa bạn đến **Bảng điều khiển Cuộc thi**, nơi bạn quản lý hai giai đoạn chính của một giải đấu bắn cung:
+
 1. **Vòng Phân hạng**
 2. **Vòng Loại trực tiếp**
 
@@ -22,7 +23,7 @@ Trước khi việc ghi điểm có thể bắt đầu, ban tổ chức phải p
 2. Chọn **Thiết lập Phân hạng**.
 3. Bạn sẽ thấy danh sách tất cả các vận động viên đã đăng ký cho hạng mục này.
 4. **Phân công Bia:** Nhập ID Bia (ví dụ: "1A", "2B") cho mỗi vận động viên.
-   - *Mẹo: Ứng dụng giúp bạn tổ chức các vận động viên bằng cách đảm bảo không có hai vận động viên nào được phân công cùng một vị trí bia trong cùng một thời điểm.*
+   - _Mẹo: Ứng dụng giúp bạn tổ chức các vận động viên bằng cách đảm bảo không có hai vận động viên nào được phân công cùng một vị trí bia trong cùng một thời điểm._
 5. **Lưu Phân công:** Khi tất cả các vận động viên đã được phân công, hãy nhấp vào lưu.
 
 Việc phân công này xác định bảng điểm kỹ thuật số nào mà vận động viên hoặc trọng tài được phân công của họ sẽ có quyền truy cập trong suốt vòng đấu.
@@ -40,6 +41,7 @@ Sau khi vòng Phân hạng hoàn tất và tất cả các điểm số được
 5. **Xem xét các Trận đấu:** Bạn có thể xem lại các cặp đấu được tạo trước khi chính thức bắt đầu Vòng Loại.
 
 ### Quản lý các lượt đặc cách (Byes)
+
 Nếu số lượng vận động viên không phải là lũy thừa hoàn hảo của hai (ví dụ: 16, 32, 64), hệ thống sẽ tự động cấp quyền **Đặc cách** cho các vận động viên được xếp hạt giống cao nhất, cho phép họ tự động tiến vào vòng tiếp theo.
 
-👉 *Bước tiếp theo:* [Tìm hiểu về Quy trình Ghi điểm](./scoring-workflow.md)
+👉 _Bước tiếp theo:_ [Tìm hiểu về Quy trình Ghi điểm](./scoring-workflow.md)

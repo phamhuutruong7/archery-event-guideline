@@ -1,0 +1,13 @@
+# Shared by every ArcheryHub project. Edit the master in archery-event-bmad/lint/shared.
+extends: default
+
+rules:
+  braces: { max-spaces-inside: 1 }
+  comments: { min-spaces-from-content: 1 }
+  comments-indentation: disable
+  document-start: disable
+  indentation: { spaces: 2, indent-sequences: whatever }
+  # Image names, URLs and shell lines do not wrap.
+  line-length: disable
+  # GitHub Actions uses `on:` as a key.
+  truthy: { check-keys: false }
