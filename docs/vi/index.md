@@ -2,8 +2,8 @@
 layout: home
 
 hero:
-  name: "Hướng dẫn ứng dụng"
-  text: "Tìm hiểu cách quản lý sự kiện bắn cung"
+  name: 'Hướng dẫn ứng dụng'
+  text: 'Tìm hiểu cách quản lý sự kiện bắn cung'
   tagline: Hướng dẫn, thực hành tốt nhất và tài liệu.
   actions:
     - theme: brand

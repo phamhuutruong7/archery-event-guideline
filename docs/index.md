@@ -2,8 +2,8 @@
 layout: home
 
 hero:
-  name: "Archery Event Guide"
-  text: "Learn how to manage your archery events"
+  name: 'Archery Event Guide'
+  text: 'Learn how to manage your archery events'
   tagline: Guidelines, best practices, and documentation.
   actions:
     - theme: brand

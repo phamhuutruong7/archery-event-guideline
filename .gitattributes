@@ -1,0 +1,8 @@
+# Shared by every ArcheryHub project. Edit the master in archery-event-bmad/lint/shared.
+# Same line endings on every computer, so formatters agree on Windows and in CI.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.jpg binary
+*.onnx binary
+*.png binary

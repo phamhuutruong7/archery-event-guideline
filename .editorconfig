@@ -1,0 +1,25 @@
+# Shared by every ArcheryHub project. Edit the master in archery-event-bmad/lint/shared.
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.{js,mjs,cjs,ts,mts,vue,astro,css,scss,py}]
+max_line_length = 100
+
+[*.{py,cs,ps1,swift,kt,kts}]
+indent_size = 4
+
+[*.md]
+trim_trailing_whitespace = false
+
+[{Makefile,.gitmodules}]
+indent_style = tab
+
+[*.{diff,patch}]
+trim_trailing_whitespace = false
