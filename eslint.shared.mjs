@@ -7,7 +7,7 @@ export const languageRules = {
   'max-depth': ['error', 4],
   'max-params': ['error', 5],
   complexity: ['error', 15],
-  'max-lines': ['error', { max: 500, skipBlankLines: true, skipComments: true }],
+  'max-lines': ['error', { max: 400, skipBlankLines: true, skipComments: true }],
   'no-alert': 'error',
   'no-console': 'error',
   'no-debugger': 'error',
