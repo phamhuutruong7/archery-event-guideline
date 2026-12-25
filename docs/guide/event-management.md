@@ -19,7 +19,7 @@ Once created, you will be redirected to the **Event Dashboard**, also known as t
 
 ## 2. The Host Panel
 
-The Host Panel (`EventDetailView`) is your central control room for managing the event lifecycle. It provides several tabs to manage different aspects of your event:
+The Host Panel is your central control room for managing the event lifecycle. It provides several tabs to manage different aspects of your event:
 
 ### Overview
 

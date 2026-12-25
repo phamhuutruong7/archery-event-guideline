@@ -1,5 +1,3 @@
-# Tài liệu mẫu
-
 # Bắt đầu
 
 Chào mừng bạn đến với tài liệu hướng dẫn của Ứng dụng Sự kiện Bắn cung.

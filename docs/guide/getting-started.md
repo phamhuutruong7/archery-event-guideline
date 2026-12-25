@@ -1,5 +1,3 @@
-# Sample Guidelines
-
 # Getting Started
 
 Welcome to the Archery Event Application guidelines.
