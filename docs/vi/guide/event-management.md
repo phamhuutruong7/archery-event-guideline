@@ -19,7 +19,7 @@ Sau khi được tạo, bạn sẽ được chuyển hướng đến **Bảng đ
 
 ## 2. Bảng điều khiển của Ban Tổ chức
 
-Bảng điều khiển của Ban Tổ chức (`EventDetailView`) là phòng điều khiển trung tâm của bạn để quản lý vòng đời sự kiện. Nó cung cấp một số tab để quản lý các khía cạnh khác nhau của sự kiện của bạn:
+Bảng điều khiển của Ban Tổ chức là phòng điều khiển trung tâm của bạn để quản lý vòng đời sự kiện. Nó cung cấp một số tab để quản lý các khía cạnh khác nhau của sự kiện của bạn:
 
 ### Tổng quan
 
